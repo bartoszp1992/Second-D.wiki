@@ -1,1 +1,1 @@
-Welcome to the Second-D wiki!
+Welcome to the Second  wiki!
